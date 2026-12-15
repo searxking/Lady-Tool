@@ -1,0 +1,36 @@
+====================================================================
+GOOGLE PLAY STORE LISTING — PINKORA
+====================================================================
+
+App Title (25 / 30 chars max — Play Policy Compliant):
+Pinkora: Daily Organizer
+
+Short Description (76 / 80 chars max):
+Private offline daily organizer for budget, skincare, habits, diary & more.
+
+Full Description:
+PINKORA – Ladies Daily Assistant
+Your Everyday Life, Beautifully Organized.
+
+Pinkora brings eight thoughtful daily tools together in one calm, elegant, 100% offline Android app—with zero requested permissions, no account required, no ads, and no tracking.
+
+EIGHT INTEGRATED DAILY TOOLS:
+• My Budget: Track daily income and expenses, set a monthly budget goal, monitor savings, and view category spending reports.
+• Shopping Assistant: Create multiple shopping lists, manage quantities and prices, calculate totals automatically, and check off purchased items.
+• Beauty & Skincare: Organize Morning, Night, and Custom skincare checklists with product notes and daily completion progress.
+• Habit Tracker: Build positive daily routines, track current and best streaks, and view 7-day and 30-day completion rates.
+• Recipe Book: Save homemade recipes with ingredients, instructions, categories, favorites, instant search, and a weekly meal plan.
+• Private Diary: Write freely behind a PIN lock with AES-256-GCM encryption backed by Android Keystore, screenshot protection, and configurable auto-lock timeout.
+• Fashion Planner: Catalog your wardrobe with text notes and plan outfit combinations by occasion (Casual, Work, Party, Festive, Travel).
+• Wellness Tracker: Log daily water intake, sleep hours and quality, mindfulness goals, and an optional private cycle log for personal organization.
+
+BILINGUAL ENGLISH + URDU (RTL):
+Switch effortlessly between English and Urdu (اردو) with complete right-to-left (RTL) layout support across every screen.
+
+PRIVACY & ZERO-PERMISSION DESIGN:
+• Zero Android permissions requested (no Internet, Camera, Location, Contacts, or Storage access).
+• 100% offline local storage—your data never leaves your phone.
+• Cloud auto-backup is disabled to keep your Private Diary strictly on your device.
+• Delete all local data anytime inside Settings or by uninstalling the app.
+
+Note: Wellness and optional cycle logs are for personal organization only and do not provide medical advice or diagnosis.

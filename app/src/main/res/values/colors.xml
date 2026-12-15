@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pinkora_primary">#FFE879A5</color>
+    <color name="pinkora_light">#FFFFF0F5</color>
+    <color name="pinkora_lavender">#FF9876BD</color>
+    <color name="pinkora_dark_text">#FF493849</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

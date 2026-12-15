@@ -1,0 +1,6 @@
+{
+  "name": "Pinkora",
+  "description": "Offline-first bilingual English and Urdu ladies daily assistant with zero permissions, featuring Budget, Shopping, Skincare, Habits, Recipes, Encrypted Diary, Fashion Planner, and Wellness Tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

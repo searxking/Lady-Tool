@@ -1,0 +1,7 @@
+PINKORA v1.0.0 (Version Code 1) — Release Notes
+
+What's New in 1.0.0:
+- Complete offline-first Ladies Daily Assistant with zero permissions and no ads.
+- Eight integrated tools: My Budget, Shopping Assistant, Beauty & Skincare, Habit Tracker, Recipe Book & Weekly Meal Plan, Encrypted Private Diary, Fashion Planner, and Wellness Tracker.
+- Full bilingual English (LTR) and Urdu (RTL) language support with instant switching.
+- Android Keystore AES-256-GCM encryption and PBKDF2 PIN lock for Private Diary with configurable auto-lock timeout.
