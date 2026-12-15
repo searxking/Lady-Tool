@@ -46,9 +46,11 @@ To build a future signed Release APK and Play Store AAB:
 2) Run:
    STORE_PASSWORD='PinkoraUpload#2026' KEY_PASSWORD='PinkoraUpload#2026' ./gradlew :app:assembleRelease :app:bundleRelease
 
-Generated outputs:
+Generated outputs (and ready-to-download copies):
   - Signed APK : app/build/outputs/apk/release/app-release.apk
+                 play-store-assets/release/pinkora-v1.0.0-release.apk
   - Signed AAB : app/build/outputs/bundle/release/app-release.aab
+                 play-store-assets/release/pinkora-v1.0.0-release.aab
 
 4. ZERO-PERMISSION AUDIT RESULTS
 --------------------------------------------------------------------
